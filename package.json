@@ -1,0 +1,23 @@
+{
+  "name": "km-currency-converter",
+  "version": "1.0.0",
+  "description": "npm package",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kiranicespice123/km-currency-converter.git"
+  },
+  "author": "kiran more",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kiranicespice123/km-currency-converter/issues"
+  },
+  "homepage": "https://github.com/Kiranicespice123/km-currency-converter#readme",
+  "dependencies": {
+    "@everapi/freecurrencyapi-js": "^1.0.1"
+  }
+}
